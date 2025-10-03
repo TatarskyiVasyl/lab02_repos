@@ -7,7 +7,6 @@
 #include <iostream>
 #include <cmath>     // для cos, sin, sqrt, PI
 #include <Windows.h> // для кирилиці у консолі
-
 using namespace std;
 
 int main()
